@@ -1,0 +1,236 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage{needspace}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+
+% ---------- page geometry ----------
+\usepackage[letterpaper,top=0.5in,bottom=0.6in,left=0.6in,right=0.6in]{geometry}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% ---------- footer with page x of y ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small Page \thepage\ of \pageref{LastPage}}
+
+% ---------- section formatting ----------
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{-6pt}\rule{\textwidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+
+% ---------- custom commands ----------
+\newcommand{\cvItem}[1]{\item\small{#1}}
+
+% org / location  then  role / dates
+\newcommand{\cvPosition}[4]{
+  \needspace{3\baselineskip}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\cvSubRole}[2]{
+    \needspace{2\baselineskip}\item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\cvLine}[2]{
+    \item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small#2 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\cvListStart}{\begin{itemize}[leftmargin=0.12in, label={}, itemsep=2pt, topsep=2pt]}
+\newcommand{\cvListEnd}{\end{itemize}\vspace{2pt}}
+\newcommand{\cvBulletStart}{\begin{itemize}[leftmargin=0.26in, label=$\bullet$, itemsep=0pt, topsep=1pt, parsep=0pt]}
+\newcommand{\cvBulletEnd}{\end{itemize}}
+
+%===========================================================
+\begin{document}
+
+%---------- HEADING ----------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  {\LARGE \textbf{Sergio Zavala}} & \small \textbf{Email:} \href{mailto:szaval314@gmail.com}{szaval314@gmail.com} \\[3pt]
+  \small \textbf{Portfolio:} \href{https://sergiozavala.tech}{sergiozavala.tech} & \small \textbf{GitHub:} \href{https://github.com/sezavala}{github.com/sezavala} \\[2pt]
+  \small \textbf{Location:} Soledad, CA & \small \textbf{LinkedIn:} \href{https://linkedin.com/in/sergiozavala1}{linkedin.com/in/sergiozavala1} \\
+\end{tabular*}
+
+%---------- RESEARCH INTERESTS ----------
+\section{Research Interests}
+\small{I am broadly interested in perception and robot learning for robots that operate outdoors in unstructured environments. Through field work on robot learning data collection and graduate study in computational perception and robotics, I am exploring directions such as learning from demonstration, robust perception under degraded sensing, and autonomy for environments like agricultural fields, planetary surfaces and the deep ocean.}
+
+%---------- EDUCATION ----------
+\section{Education}
+\cvListStart
+  \cvPosition
+    {Georgia Institute of Technology}{Atlanta, GA (online)}
+    {M.S. Computer Science, Computational Perception and Robotics}{Starting Jan 2027}
+    \cvBulletStart
+      \cvItem{\textbf{Planned focus:} computer vision, robot planning, machine learning for robotics.}
+    \cvBulletEnd
+  \cvPosition
+    {California State University, Monterey Bay}{Seaside, CA}
+    {B.S. Computer Science, Data Science Concentration, Magna Cum Laude}{Sep 2022 -- May 2026}
+    \cvBulletStart
+      \cvItem{\textbf{Academic Profile:} GPA 3.82/4.00. Dean's List, College of Science (2022--2026).}
+      \cvItem{\textbf{Capstone:} NLP pipeline for analysis of open-ended course evaluation data.}
+    \cvBulletEnd
+\cvListEnd
+
+%---------- RESEARCH EXPERIENCE ----------
+\section{Research Experience}
+\cvListStart
+
+  \cvPosition
+    {University of California, Santa Cruz}{Santa Cruz, CA}
+    {Undergraduate Researcher, NIH NHGRI GREAT Program}{Jun 2025 -- May 2026}
+    \cvBulletStart
+      \cvItem{\textbf{Graph-Based Annotation Transfer:} Developed a Python toolkit projecting gene annotations across pangenome graphs of 462 human assemblies, addressing a reproducibility gap in graph-based annotation transfer.}
+      \cvItem{\textbf{Evaluation and Failure Analysis:} Built pipelines over millions of annotation records; benchmarked accuracy against existing methods and characterized when projection succeeds or fails.}
+      \cvItem{\textbf{Impact:} Workflows adopted for downstream analysis; results presented at two national meetings and one institutional symposium.}
+      \cvItem{\textbf{Academic advisors:} Prajna Hebbar, Benedict Paten}
+    \cvBulletEnd
+
+  \cvPosition
+    {California State University, Monterey Bay}{Seaside, CA}
+    {Capstone Undergraduate Researcher}{Apr 2026 -- May 2026}
+    \cvBulletStart
+      \cvItem{\textbf{Natural Language Processing:} Built a pipeline converting open-ended course evaluations into sentiment labels, themes and summaries for instructional review.}
+      \cvItem{\textbf{Model Comparison:} Benchmarked summarization and sentiment models across CSUMB and UCLA datasets with scripts that compare heterogeneous evaluation formats.}
+    \cvBulletEnd
+
+\cvListEnd
+
+%---------- WORK EXPERIENCE ----------
+\section{Work Experience}
+\cvListStart
+
+  \cvPosition
+    {Agrobotics}{Salinas, CA}
+    {Data Operations Supervisor}{Jul 2026 -- Present}
+    \cvBulletStart
+      \cvItem{\textbf{Field Robotics Operations:} Lead 12 engineers across five teleoperated robotic systems generating demonstration data for imitation learning; promoted from Data Collection Engineer after three months.}
+      \cvItem{\textbf{Data Quality:} Define and enforce the episode-quality criteria that decide which trajectories enter the training set, across 100,000+ successful episodes and 1,200+ field shifts.}
+      \cvItem{\textbf{Systems Debugging:} Diagnose Dynamixel servo, power and connectivity faults in the field; reconfigure ZED stereo cameras and debug NVIDIA Jetson Orin compute units.}
+      \cvItem{\textbf{Impact:} Supported a 3x rise in collection efficiency and 4x rise in hourly throughput within one month.}
+    \cvBulletEnd
+
+  \cvSubRole
+    {Data Collection Engineer}{Apr 2026 -- Jul 2026}
+    \cvBulletStart
+      \cvItem{\textbf{Demonstration Collection:} Teleoperated robotic arms via GELLO leader-follower rigs to record manipulation episodes; resolved recording and hardware faults in the field.}
+    \cvBulletEnd
+
+  \cvPosition
+    {Computing Talent Initiative (CTI)}{Remote}
+    {Software Engineer}{Feb 2025 -- Present}
+    \cvBulletStart
+      \cvItem{\textbf{Data Infrastructure:} Build analytics endpoints, reporting workflows and a Python/SQLAlchemy API that automate operational reporting across student cohorts.}
+    \cvBulletEnd
+
+  \cvPosition
+    {EBSCO Information Services / CodeDay}{Remote}
+    {Machine Learning Engineer Intern}{Oct 2024 -- Nov 2024}
+    \cvBulletStart
+      \cvItem{\textbf{Summarization:} Co-developed an open-source system using a fine-tuned Longformer Encoder-Decoder over arXiv papers; built the inference endpoint and preprocessing pipeline.}
+      \cvItem{\textbf{Impact:} 2.8x ROUGE-1 improvement over the pretrained baseline.}
+    \cvBulletEnd
+
+  \cvPosition
+    {Oppia / CodeDay}{Remote}
+    {Software Engineer Intern}{Jun 2024 -- Aug 2024}
+    \cvBulletStart
+      \cvItem{\textbf{Open Source:} Contributed TypeScript validation logic and unit tests to a learning platform serving over 1 million learners.}
+    \cvBulletEnd
+
+\cvListEnd
+
+%---------- TEACHING ----------
+\section{Teaching Experience}
+\cvListStart
+  \cvPosition
+    {California State University, Monterey Bay}{Seaside, CA}
+    {Instructional Student Assistant, School of Computing and Design}{Aug 2025 -- May 2026}
+    \cvBulletStart
+      \cvItem{\textbf{CST 238:} Introduction to Data Structures. Office hours, labs, grading.}
+      \cvItem{\textbf{CST 237:} Introduction to Computer Architecture. Office hours, labs, grading.}
+      \cvItem{\textbf{Course tools:} Built a command-line teaching tool for binary conversion and arithmetic; authored guidelines for responsible use of generative AI in coursework.}
+    \cvBulletEnd
+\cvListEnd
+
+%---------- HONORS ----------
+\section{Honors and Awards}
+\cvListStart
+  \cvLine{NSF ExLENT CTCtoAI Student Fellowship}{2025 -- 2026}
+  \cvLine{NIH NHGRI GREAT Scholar}{2024 -- 2026}
+  \cvLine{Outstanding Research Poster, CSUMB Summer Research Symposium}{2025}
+  \cvLine{JFW Cares Scholarship}{2025 -- 2026}
+  \cvLine{Dean's List, CSUMB College of Science}{2022 -- 2026}
+\cvListEnd
+
+%---------- PRESENTATIONS ----------
+\section{Presentations}
+\cvListStart
+  \cvItem{\textbf{Zavala, Sergio}, Prajna Hebbar, Benedict Paten. ``Pangenome Annotation Toolkit: A Solution for Mapping Gene Annotations Through a Graph.'' \textit{Poster.}}
+  \cvLine{\textit{NHGRI Training Meeting}, St. Louis, MO.}{2026}
+  \cvLine{\textit{SACNAS National Diversity in STEM Conference}, Columbus, OH.}{2025}
+  \cvLine{\textit{CSUMB Summer Research Symposium}, Seaside, CA. Outstanding Research Poster.}{2025}
+\cvListEnd
+
+%---------- SERVICE ----------
+\section{Service}
+\cvListStart
+  \cvLine{Artifact Evaluation Committee, ACM Symposium on Access Control Models and Technologies (SACMAT)}{2026}
+  \cvLine{Mentor, NIH NHGRI GREAT Scholars Program}{2026}
+  \cvLine{Data Analyst Volunteer, United Way of Monterey County}{2026}
+\cvListEnd
+
+%---------- LEADERSHIP ----------
+\section{Leadership Experience}
+\cvListStart
+  \cvPosition
+    {Computing Talent Initiative}{Remote}
+    {Accelerate Program Student Assistant}{Summer 2025 -- Present}
+    \cvBulletStart
+      \cvItem{\textbf{Activities:} Support program operations and mentorship for students entering computing careers.}
+    \cvBulletEnd
+  \cvPosition
+    {CS++ Program, CSUMB}{Seaside, CA}
+    {Student Ambassador}{Fall 2022 -- Fall 2023}
+    \cvBulletStart
+      \cvItem{\textbf{Activities:} Promoted computing pathways to prospective and incoming students, especially students underrepresented in CS.}
+    \cvBulletEnd
+\cvListEnd
+
+%---------- PROJECTS ----------
+\section{Open Source Software / Projects}
+\cvListStart
+  \cvItem{\textbf{CAPTCHA Robustness Analysis:} Multi-output CNN decoding distorted CAPTCHAs via transfer learning and targeted augmentation; 20\%+ accuracy gain over baseline, with analysis of which distortion and noise conditions degrade recognition. \emph{TensorFlow, Keras, VGG16, OpenCV.}}
+  \cvItem{\textbf{Pangenome Annotation Toolkit:} Command-line tool for projecting gene annotations through pangenome graphs. \emph{Python.}}
+  \cvItem{\textbf{Gen AI Feedback Tool:} AI-assisted feedback pipeline for student blog posts, cutting turnaround from weeks to about 10 minutes for 100+ students. \emph{Google Apps Script.}}
+\cvListEnd
+
+%---------- SKILLS ----------
+\section{Technical Skills}
+\cvListStart
+  \cvItem{\textbf{Languages:} Python, C++, Java, SQL, Bash}
+  \cvItem{\textbf{Machine Learning:} PyTorch, TensorFlow/Keras, scikit-learn, transfer learning, model evaluation and benchmarking}
+  \cvItem{\textbf{Robotics and Hardware:} ZED stereo cameras, NVIDIA Jetson Orin, Dynamixel servos, GELLO teleoperation, ROS-based tooling}
+  \cvItem{\textbf{Data and Tools:} Pandas, NumPy, matplotlib, Jupyter, PostgreSQL, Git, Docker, Linux}
+\cvListEnd
+
+\end{document}
