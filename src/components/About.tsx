@@ -1,7 +1,7 @@
 export function About() {
   return (
-    <section id="about" className="py-24">
-      <div className="mx-auto w-full max-w-6xl px-6 py-16">
+    <section id="about" className="py-16">
+      <div className="mx-auto w-full max-w-6xl px-6">
         <h2 className="text-2xl font-semibold text-zinc-900">About Me</h2>
         <p className="mt-4 max-w-3xl text-lg leading-relaxed text-zinc-600">
           Welcome! I am a Software Engineer currently working on the field side
