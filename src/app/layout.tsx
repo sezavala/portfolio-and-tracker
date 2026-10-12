@@ -15,6 +15,18 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Sergio Zavala's Portfolio",
   description: "Showcasing the work and projects of Sergio Zavala",
+  keywords: [
+    "Sergio Zavala",
+    "Portfolio",
+    "Software Engineer",
+    "Agricultural Robotics",
+  ],
+  authors: [
+    {
+      name: "Sergio Zavala",
+      url: "https://www.linkedin.com/in/sergiozavala1/",
+    },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
