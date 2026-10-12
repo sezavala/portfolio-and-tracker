@@ -1,6 +1,6 @@
 export function Header() {
   return (
-    <header className="flex items-center justify-between p-4 dark:bg-black dark:text-white">
+    <header className="flex items-center justify-between p-4">
       <a href="#" className="text-xl font-bold">
         Sergio Zavala
       </a>
