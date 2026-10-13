@@ -3,6 +3,7 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Experience } from "@/components/Experience";
 import { Research } from "@/components/Research";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <About />
       <Experience />
       <Research />
+      <Footer />
     </>
   );
 }

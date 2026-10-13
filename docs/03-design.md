@@ -76,7 +76,7 @@ Drafted by Claude from my CV (2026-10-10). **Edit freely, this is my voice, not 
 
 ### About
 
-I work on the field side of robot learning at Agrobotics, where I lead the team that collects demonstration data for imitation learning on teleoperated robots. Before that I did research on large-scale genomics software at UC Santa Cruz and built ML systems for summarization and vision. I'm still exploring my research direction; right now I'm drawn to perception and robot learning for robots that work outdoors, from farm fields to planetary and ocean exploration. This fall I'm preparing for Georgia Tech's OMSCS in perception and robotics.
+I work in agricultural robotics at Agrobotics, where I lead a field operations team. Before that I did research on large-scale genomics software at UC Santa Cruz and built ML systems for summarization and vision. I'm still exploring my research direction; right now I'm drawn to perception and robot learning for robots that work outdoors, from farm fields to planetary and ocean exploration. This fall I'm preparing for Georgia Tech's OMSCS in perception and robotics.
 
 ### Now
 
@@ -89,10 +89,7 @@ I work on the field side of robot learning at Agrobotics, where I lead the team 
 **Agrobotics** · Salinas, CA
 *Data Operations Supervisor* · Jul 2026 to present (promoted from Data Collection Engineer, Apr to Jul 2026)
 
-- Lead 12 engineers running five teleoperated robotic systems that collect demonstration data for imitation learning; promoted after three months.
-- Define the episode-quality criteria that decide which trajectories enter training, across 100,000+ episodes and 1,200+ field shifts.
-- Helped raise collection efficiency 3x and hourly throughput 4x within one month.
-- Diagnose servo, stereo camera and Jetson Orin compute faults in the field to keep robots running.
+- Lead a field operations team (details kept generic: Agrobotics is in stealth, under NDA).
 
 **Computing Talent Initiative** · Remote
 *Software Engineer* · Feb 2025 to present
@@ -160,7 +157,7 @@ szaval314@gmail.com · github.com/sezavala · linkedin.com/in/sergiozavala1 · R
 
 ### Check before publishing
 
-- [ ] **Agrobotics numbers** (12 engineers, 100,000+ episodes, 3x and 4x): they're on your CV already, but confirm with your manager that they're fine on a public website.
+- [x] **Agrobotics details:** stealth startup under NDA, so keep it generic on the site (no numbers, hardware, or methods).
 - [ ] Pick a headline.
 - [ ] Add what you're reading to Now.
 - [ ] Find one image or video per project.
