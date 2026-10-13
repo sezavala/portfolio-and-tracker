@@ -26,6 +26,11 @@ export function Header() {
                 Research
               </a>
             </li>
+            <li>
+              <a href="#contact" className="hover:underline">
+                Contact
+              </a>
+            </li>
           </ul>
         </nav>
       </Container>
