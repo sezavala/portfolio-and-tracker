@@ -17,8 +17,8 @@ export function Header() {
             </a>
           </li>
           <li>
-            <a href="#contact" className="hover:underline">
-              Contact
+            <a href="#research" className="hover:underline">
+              Research
             </a>
           </li>
         </ul>

@@ -1,15 +1,17 @@
+import { Container } from "./Container";
+
 import Image from "next/image";
-import { Job, jobs } from "@/data/experience";
+import { jobDict, jobs } from "@/data/experience";
 
 export function Experience() {
   return (
     <section id="experience" className="py-16">
-      <div className="mx-auto w-full max-w-6xl px-6">
+      <Container>
         <h2 className="text-2xl font-semibold text-zinc-900">Experience</h2>
 
         {/* Timeline: a thin line down the left (border-l). Each job sits on it. */}
         <ol className="ml-6 mt-8 border-l border-zinc-200">
-          {jobs.map((job: Job) => (
+          {jobs.map((job: jobDict) => (
             <li
               key={`${job.company}-${job.title}`}
               className="relative mb-10 ml-8 last:mb-0"
@@ -73,7 +75,7 @@ export function Experience() {
             </li>
           ))}
         </ol>
-      </div>
+      </Container>
     </section>
   );
 }
