@@ -23,9 +23,9 @@ export const jobs: jobDict[] = [
     startDate: "July 2026",
     endDate: "Present",
     bulletPoints: [
-      "Lead a team of data operators in the field",
-      "Develop and implement data collection protocols",
-      "Collaborate with engineers to improve data quality",
+      "Lead a field operations team",
+      "Develop and maintain operating procedures and quality checks",
+      "Work closely with the engineering team",
     ],
     logo: "/experience/agrobotics.jpg",
   },
@@ -36,8 +36,8 @@ export const jobs: jobDict[] = [
     startDate: "April 2026",
     endDate: "July 2026",
     bulletPoints: [
-      "Teleoperated robotic arms with GELLO leader-follower rigs to record demonstration episodes for imitation learning",
-      "Resolved recording failures and hardware faults in the field, working in the production robotics codebase and ROS-based tooling",
+      "Operated robotic systems in the field",
+      "Troubleshot hardware and software issues on-site alongside engineers",
     ],
     logo: "/experience/agrobotics.jpg",
   },

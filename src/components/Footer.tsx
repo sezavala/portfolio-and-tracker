@@ -37,8 +37,8 @@ export function Footer() {
           <div>
             <h2 className="text-lg font-semibold">Contact</h2>
             <p className="mt-4 text-zinc-600">
-              Open to conversations about robotics, perception, and software
-              roles. The fastest way to reach me is email.
+              Open to conversations about robotics, perception, and software.
+              The fastest way to reach me is email.
             </p>
             <ul className="mt-4 flex flex-wrap gap-3">
               {contactLinks.map((link) => (
