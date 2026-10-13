@@ -4,13 +4,15 @@ export function Header() {
   return (
     <header className="py-4">
       {/* Container lines the nav up with the content below it. */}
-      <Container className="flex items-center justify-between gap-4">
+      {/* Phones: name stacked above the links. sm (640px+): one row. */}
+      <Container className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
         <a href="#" className="shrink-0 text-lg font-bold sm:text-xl">
           Sergio Zavala
         </a>
         <nav>
-          {/* Smaller text and gaps on phones so all links fit at 375px. */}
-          <ul className="flex gap-3 text-sm sm:gap-5 sm:text-base">
+          {/* flex-wrap: on very narrow phones, links wrap instead of
+              spilling off the screen. */}
+          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm sm:gap-6 sm:text-base">
             <li>
               <a href="#about" className="hover:underline">
                 About

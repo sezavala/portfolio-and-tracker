@@ -17,7 +17,7 @@ export function Hero() {
           </p>
           {/* Focus line: small, uppercase, spaced out, muted */}
           <p className="mt-3 text-sm uppercase tracking-wide text-zinc-500">
-            Agricultural robotics · Perception · Robot learning data
+            Robotics · Perception · Machine learning
           </p>
           <a
             className="mt-8 inline-block rounded-lg bg-zinc-900 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-zinc-700"
