@@ -3,7 +3,7 @@ export type Link = {
   href: string;
 };
 
-export type Job = {
+export type jobDict = {
   title: string;
   company: string;
   location: string;
@@ -15,7 +15,7 @@ export type Job = {
   links?: Link[];
 };
 
-export const jobs: Job[] = [
+export const jobs: jobDict[] = [
   {
     title: "Data Operations Supervisor",
     company: "Agrobotics",
