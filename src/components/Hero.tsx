@@ -13,11 +13,11 @@ export function Hero() {
             Sergio Zavala
           </h1>
           <p className="mt-4 text-lg text-zinc-600 lg:text-xl">
-            Software engineer working toward autonomous systems and perception.
+            Robotics and ML engineer working toward robot learning.
           </p>
           {/* Focus line: small, uppercase, spaced out, muted */}
           <p className="mt-3 text-sm uppercase tracking-wide text-zinc-500">
-            Robotics · Perception · Machine learning
+            Robotics · Machine learning · Robot learning
           </p>
           <a
             className="mt-8 inline-block rounded-lg bg-zinc-900 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-zinc-700"

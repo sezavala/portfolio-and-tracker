@@ -51,7 +51,7 @@ export const projects: projectDict[] = [
     title: "GaelCraves",
     role: "Team of 4 · lead contributor",
     description:
-      "Food-ordering platform for friends business. A Spring Boot API with JWT and OAuth login, Stripe payments and PostgreSQL, plus a React Native mobile app with ordering and admin tools.",
+      "Food-ordering platform built for a small local restaurant. A Dockerized Spring Boot API with JWT and OAuth login, Stripe payments and PostgreSQL, deployed to Heroku, plus a React Native mobile app with ordering and admin tools.",
     highlight: {
       value: "160+",
       label: "commits across the API and mobile app",

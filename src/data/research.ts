@@ -40,7 +40,8 @@ export const researchProjects: ResearchProject[] = [
     researchAreas: ["NLP", "Model evaluation", "RAG"],
     bulletPoints: [
       "Built an NLP pipeline that turns noisy course-evaluation comments into sentiment labels, themes and summaries",
-      "Benchmarked RoBERTa, DistilRoBERTa, Gemma and Llama across CSUMB and UCLA datasets, with metrics for insight quality and generalization",
+      "Found Llama 3 best for topic labeling (55.6% micro-F1 vs. 35.8% for RoBERTa) by benchmarking 4 models against human labels",
+      "Matched human sentiment scores within 1 point on 91.8% of 195 items by prompting Llama 3 with scoring rubrics",
     ],
     logo: "/experience/csumb.jpg",
     links: [
